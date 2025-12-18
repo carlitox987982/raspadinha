@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Raspadinha do Cria</title>
+<style>
+body {
+font-family: Arial, sans-serif;
+background: #111;
+color: #fff;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+}
+
+.card {
+background: #222;
+padding: 30px;
+border-radius: 15px;
+text-align: center;
+width: 300px;
+box-shadow: 0 0 20px #000;
+}
+
+button {
+margin-top: 20px;
+padding: 12px 20px;
+font-size: 16px;
+border: none;
+border-radius: 8px;
+cursor: pointer;
+background: #00ff88;
+font-weight: bold;
+}
+
+#resultado {
+margin-top: 20px;
+font-size: 20px;
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+<h2>🎉 Raspadinha 🎉</h2>
+<p>Clica pra raspar e ver se ficou rico</p>
+<button onclick="raspar()">RASPAR</button>
+<div id="resultado"></div>
+</div>
+
+<script>
+function raspar() {
+const premios = [
+"Ganhou o cu do Bruno/Nathan/Lincon",
+"Ganhou um bqt do Bruno/Nathan/Lincon",
+"Ganhou um tiro no pé ou na mão",
+"Ganhou uma fotinha do Bruno/Nathan/Lincon",
+"Ganhou porra nenhuma",
+"Ganhou uma ficado com Matheus (que azar)"
+];
+
+const sorteio = Math.floor(Math.random() * premios.length);
+document.getElementById("resultado").innerHTML = premios[sorteio];
+}
+</script>
+
+</body>
+</html>
